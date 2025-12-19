@@ -1,0 +1,32 @@
+[2025-12-17 16:22:15,601: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/app/utils.py:203: CDeprecationWarning: 
+    The 'CELERY_RESULT_BACKEND' setting is deprecated and scheduled for removal in
+    version 6.0.0. Use the result_backend instead
+
+  deprecated.warn(description=f'The {setting!r} setting',
+
+[2025-12-17 16:22:15,602: WARNING/MainProcess] Please run `celery upgrade settings path/to/settings.py` to avoid these warnings and to allow a smoother upgrade to Celery 6.0.
+[2025-12-17 16:22:18,722: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-12-17 16:22:18,769: INFO/MainProcess] Connected to redis://redis:6379/0
+[2025-12-17 16:22:18,771: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:507: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-12-17 16:22:18,783: INFO/MainProcess] mingle: searching for neighbors
+[2025-12-17 16:22:19,832: INFO/MainProcess] mingle: all alone
+[2025-12-17 16:22:19,948: INFO/MainProcess] celery@6c5824d9c6e9 ready.
+[2025-12-17 16:22:24,308: INFO/MainProcess] Events of group {task} enabled by remote.
+[2025-12-17 16:25:16,874: INFO/MainProcess] Task project.users.tasks.task_test_logger[0d3dac8c-f5ec-429f-ae16-4dbfc583bc71] received
+[2025-12-17 16:25:16,889: INFO/ForkPoolWorker-7] Task project.users.tasks.task_test_logger[0d3dac8c-f5ec-429f-ae16-4dbfc583bc71] succeeded in 0.00994218699997873s: None
+[2025-12-17 16:25:16,896: INFO/ForkPoolWorker-7] Connecting to redis
+[2025-12-17 16:25:16,904: INFO/ForkPoolWorker-7] Redis connection made
+[2025-12-17 16:25:16,906: INFO/ForkPoolWorker-7] Connecting to redis
+[2025-12-17 16:25:16,911: INFO/ForkPoolWorker-7] Redis connection made
+[2025-12-17 16:25:16,944: INFO/ForkPoolWorker-7] Redis connection lost
+[2025-12-17 16:25:16,952: INFO/ForkPoolWorker-7] Redis connection lost

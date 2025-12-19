@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+venv/
+.venv/
+
+# Celery
+# The directory where Celery beat stores the schedule state
+celerybeat-schedule
+celeryd.pid
+celeryd@.pid
+
+# Environments
+.env
+.flaskenv
+
+# Editor/IDE-specific files
+.idea/
+.vscode/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
